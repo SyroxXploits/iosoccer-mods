@@ -25,6 +25,7 @@ Iosoccer Mod Manager is an open-source application designed to simplify the inst
 1. Clone this repository:  
    ```bash
    git clone https://github.com/SyroxXploits/iosoccer-mods.git
+   ```
 
 ### Usage (packed exe)
 
@@ -35,3 +36,11 @@ Iosoccer Mod Manager is an open-source application designed to simplify the inst
 
 ### Support
 [![Discord](https://img.shields.io/badge/Join%20Discord-7289da?logo=discord&logoColor=white&style=flat)](https://discord.gg/vSTvNs9ENJ)
+
+## Project policies
+
+- [Privacy](PRIVACY.md)
+- [Security](SECURITY.md)
+- [Code signing](CODE_SIGNING_POLICY.md)
+- [Third-party content](THIRD_PARTY_NOTICES.md)
+- [MIT License](LICENSE) for original manager source and documentation
