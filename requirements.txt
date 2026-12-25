@@ -1,0 +1,5 @@
+packaging>=24
+Pillow>=10
+rarfile>=4.0
+requests>=2.32
+ttkbootstrap>=1.12
