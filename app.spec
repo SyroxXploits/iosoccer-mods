@@ -10,7 +10,7 @@ a = Analysis(
     pathex=[],
     binaries=[],
     datas=tkinter_datas,          # <-- include Tcl/Tk files here
-    hiddenimports=['tkinter'],    # <-- make sure tkinter module is included
+    hiddenimports=['tkinter', 'rarfile', 'archive_utils'],
     hookspath=[],
     hooksconfig={},
     runtime_hooks=[],
@@ -40,5 +40,5 @@ exe = EXE(
     target_arch=None,
     codesign_identity=None,
     entitlements_file=None,
-    icon=['C:\\path\ios.ico'],
+    icon=None,
 )
